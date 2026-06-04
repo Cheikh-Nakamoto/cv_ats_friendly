@@ -1,0 +1,154 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — Rust Backend/Systems Engineer (ATS Optimized)
+%  Version: ATS 95+/100 | Single Column | Max 2 Pages
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+% ---- PACKAGES ----
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- SECTION FORMATTING ----
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+% ---- LIST FORMATTING ----
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+% ---- CUSTOM COMMANDS ----
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  HEADER
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Rust Backend Engineer \textbar{} Systems \& Performance \textbar{} Distributed Systems}\\[4pt]
+  {\small
+    Dakar, Senegal \textbar{} Open to Remote \& Relocation \textbar{}
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com}
+  }\\[2pt]
+  {\small
+    \href{https://linkedin.com/in/cheikh-mounirou-coly-diouf}{linkedin.com/in/cheikh-mounirou-coly-diouf}
+    \textbar{}
+    \href{https://github.com/CheikhNakamoto}{github.com/CheikhNakamoto}
+    \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFESSIONAL SUMMARY
+% ============================================================
+\section*{Professional Summary}
+
+Performance-driven Software Engineer specializing in Rust, asynchronous programming (Tokio, Axum), and high-throughput backend services. Proven expertise in building distributed trading engines, decentralized oracle networks, and real-time data processing pipelines. Proficient in memory-safe systems development, concurrent processing with Rayon, and protocol integration (gRPC, FIX). Adept at deploying highly reliable services leveraging PostgreSQL (TimescaleDB) and Redis within Dockerized infrastructures.
+
+% ============================================================
+%  TECHNICAL SKILLS
+% ============================================================
+\section*{Technical Skills}
+
+\noindent
+\textbf{Languages:} Rust, Go, C, SQL, Solidity
+
+\noindent
+\textbf{Rust Ecosystem:} Tokio, Axum, Rayon, Nalgebra, Serde, Tracing, Cargo
+
+\noindent
+\textbf{Architecture \& Protocols:} gRPC, Protobuf, REST APIs, FIX Protocol, Event-Driven Architecture, Blockchain (Web3)
+
+\noindent
+\textbf{Databases \& Messaging:} PostgreSQL, TimescaleDB (Time-series), Redis (Pub/Sub \& Streams), Kafka
+
+\noindent
+\textbf{DevOps \& Tools:} Docker, Docker Compose, Linux, Git, CI/CD, Prometheus, Grafana
+
+\noindent
+\textbf{Testing:} Unit Testing, Property-based Testing, Benchmarking
+
+% ============================================================
+%  PROJECTS
+% ============================================================
+\section*{Projects}
+
+% ---- BRVM TRADING ENGINE ----
+\projheader{BRVM Trading Engine}{2025}{High-Performance Algorithmic Trading Platform}
+\noindent\textit{Stack: Rust \textbar{} Tokio \textbar{} Rayon \textbar{} gRPC \textbar{} TimescaleDB \textbar{} Redis \textbar{} Go}
+\begin{itemize}
+  \item Engineered the core quantitative calculation engine in Rust, capable of processing massive historical market data arrays 10x faster than traditional Python solutions.
+  \item Implemented highly parallelized technical indicator computations (SMA, EMA, RSI, MACD) across 66 financial tickers simultaneously using the Rayon data-parallelism library.
+  \item Designed a robust inter-process communication layer utilizing gRPC and Protobufs, enabling ultra-low latency data streaming between the Rust execution engine and the Go API Gateway.
+  \item Integrated TimescaleDB on top of PostgreSQL for optimized storage and retrieval of time-series market ticks, scaling seamlessly alongside Redis Streams for async message queuing.
+  \item Developed custom memory-safe logic for the FIX Protocol using quickfix-rs to establish secure IPSec VPN order routing with external brokers.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- AFRIORACLE ----
+\projheader{AfriOracle Network}{2025}{Decentralized Oracle Infrastructure for Financial Markets}
+\noindent\textit{Stack: Rust (Axum) \textbar{} Tokio \textbar{} Solidity \textbar{} Hardhat \textbar{} PostgreSQL \textbar{} Docker}
+\begin{itemize}
+  \item Built a high-availability off-chain aggregation engine in Rust (Axum framework) to collect, validate, and cryptographically sign external financial data feeds prior to blockchain submission.
+  \item Leveraged Rust's asynchronous Tokio runtime to handle hundreds of concurrent WebSocket data subscriptions without thread blocking, ensuring real-time data freshness.
+  \item Implemented a hybrid on-chain/off-chain architecture bridging Rust background services with Ethereum-compatible smart contracts deployed on Polygon.
+  \item Established automated Docker-based development environments to rapidly deploy the Rust backend alongside PostgreSQL and Redis dependencies.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- SYSTEM UTILITIES ----
+\projheader{Generateur-d-architecture \& System Tools}{2024}{Low-level System Utilities}
+\noindent\textit{Stack: Rust \textbar{} Makefile \textbar{} Slint \textbar{} Shell}
+\begin{itemize}
+  \item Developed zero-overhead command-line utilities and structural generators in Rust, leveraging strict ownership rules to completely eliminate memory leaks and race conditions.
+  \item Integrated C/C++ build chains using Makefiles and Rust FFI (Foreign Function Interfaces) where necessary.
+\end{itemize}
+
+% ============================================================
+%  EDUCATION
+% ============================================================
+\section*{Education}
+
+\noindent\textbf{01 Talent Senegal -- Zone 01 Dakar} \hfill Jan 2023 -- 2026\\
+\textit{Full-Stack Developer Program}\\
+Project-based, peer-to-peer engineering curriculum focusing on systems programming, concurrency, and advanced algorithm optimization.
+
+\vspace{3pt}
+
+\noindent\textbf{Lyce Demba Diop  -- Mbour} \hfill 2018 -- 2021\\
+\textit{Bachelor's program in general science S2}
+
+% ============================================================
+%  LANGUAGES
+% ============================================================
+\section*{Languages}
+
+\noindent French (Native) \textbar{} Wolof (Native) \textbar{} English (Professional)
+
+\end{document}

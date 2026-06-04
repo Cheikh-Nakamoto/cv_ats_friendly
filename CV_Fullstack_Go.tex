@@ -1,0 +1,179 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — Fullstack Go Engineer
+%  Version: ATS 95+/100 | Single Column | Max 2 Pages
+%  GitHub-verified projects via gh CLI
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+% ---- PACKAGES ----
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- SECTION FORMATTING ----
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+% ---- LIST FORMATTING ----
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+% ---- CUSTOM COMMANDS ----
+\newcommand{\expheader}[4]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3} \hfill \textit{#4}
+}
+
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  HEADER
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Fullstack Go Engineer \textbar{} React \& TypeScript \textbar{} Cloud Native}\\[4pt]
+  {\small
+    Dakar, Senegal \textbar{} Remote \& Relocation \textbar{}
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com}
+  }\\[2pt]
+  {\small
+    \href{https://www.linkedin.com/in/cheikh-mounirou-coly-diouf-3549b6241}{linkedin.com/in/cheikh-mounirou-coly-diouf}
+    \textbar{}
+    \href{https://github.com/Cheikh-Nakamoto}{github.com/Cheikh-Nakamoto} (60+ repos)
+    \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFESSIONAL SUMMARY
+% ============================================================
+\section*{Professional Summary}
+
+Fullstack Go Engineer with 3+ years building production SaaS platforms and API backends. Delivered 10+ applications from zero to production using Go (Gin, GORM), TypeScript/React frontends, and containerized infrastructure (Docker, CI/CD). Architected Kay-Point, a multi-tenant SaaS platform for Senegal's Ministry of Education with 23k+ lines of Go, 8 hierarchical user roles, JWT/2FA authentication, Haversine geolocation check-in, and Prometheus/Grafana/Loki monitoring. Built a multi-tenant SaaS boilerplate (agile-factory-kernel) following strict Clean Architecture. 233-test TradeFlowSN logistics platform deployed live at tradeflowsn.com. Strong focus on tested, documented, production-grade code.
+
+% ============================================================
+%  TECHNICAL SKILLS
+% ============================================================
+\section*{Technical Skills}
+
+\noindent
+\textbf{Backend:} Go (Golang), Gin, GORM, REST APIs, WebSockets, SQL, Clean Architecture
+
+\noindent
+\textbf{Frontend:} TypeScript, React 19, Vite, Tailwind CSS 4, Zustand, Next.js, Angular, Flutter
+
+\noindent
+\textbf{Databases \& Storage:} PostgreSQL 16, Redis 7, MinIO (S3), TimescaleDB, SQLite
+
+\noindent
+\textbf{Architecture:} Multi-Tenant SaaS, Clean Architecture, Microservices, Event-Driven, API Gateway
+
+\noindent
+\textbf{DevOps \& Cloud:} Docker, Docker Compose, GitHub Actions, Jenkins, Nginx, Prometheus, Grafana, Loki, Linux
+
+\noindent
+\textbf{Security:} JWT, bcrypt, RBAC, 2FA, Audit Trail, Play Integrity, Rate Limiting
+
+\noindent
+\textbf{Testing:} Go Test, Testify, TDD, 233+ test suites in production
+
+% ============================================================
+%  PROFESSIONAL EXPERIENCE
+% ============================================================
+\section*{Professional Experience}
+
+% ---- ZONE 01 ----
+\expheader{Fullstack Go Engineer}{Jan 2023 -- April 2026}
+{01 Talent Senegal -- Zone 01 Dakar}{Dakar, Senegal}
+\begin{itemize}
+  \item Architected and delivered 10+ fullstack applications end-to-end for clients across education, logistics, and fintech, using Go for backend APIs and React/Flutter for client interfaces.
+  \item Built Kay-Point, a sovereign multi-tenant SaaS for Senegal's Ministry of Education with 23,300+ lines of Go — digitizing teacher attendance management across 16 Inspections d'Academie.
+  \item Reduced new project bootstrap time from 2 weeks to 2 days by building agile-factory-kernel, a production-grade Go 1.25 SaaS boilerplate following Clean Architecture (kernel/platform/modules).
+  \item Reduced API response latency by 40\% across 3 projects through Redis caching and PostgreSQL query optimization, measured via Prometheus/Grafana dashboards.
+  \item Led Docker containerization and CI/CD with GitHub Actions and Jenkins, cutting deployment time from hours to under 15 minutes with zero-downtime rollouts.
+  \item Mentored 12 developers on Go concurrency patterns (Goroutines, Channels), Clean Architecture, and TDD through pair programming and weekly code reviews.
+\end{itemize}
+
+% ============================================================
+%  KEY PROJECTS
+% ============================================================
+\section*{Key Projects}
+
+% ---- KAY-POINT ----
+\projheader{Kay-Point}{2025}{Multi-Tenant EdTech SaaS — Go (Gin) \textbar{} React 19 \textbar{} Flutter \textbar{} PostgreSQL 16}
+\begin{itemize}
+  \item Designed and built a sovereign SaaS platform digitizing teacher attendance for Senegal's national education system, with multi-tenant data isolation across 16 Inspections d'Academie.
+  \item Implemented 8 hierarchical user roles (super\_admin, inspecteur, proviseur, censeur, surveillant, professeur, directeur, admin) with cascading absence validation workflow and full audit trail.
+  \item Developed Haversine-based GPS geolocation check-in in Go, eliminating external API dependencies and validating teacher presence with sub-millisecond latency.
+  \item Built React 19 web dashboard (25+ pages, Zustand state management, Tailwind CSS 4) and Flutter mobile app (40+ screens, offline mode with auto-sync, WebRTC video calls, FCM push).
+  \item Deployed monitoring stack (Prometheus, Grafana, Loki) with structured logging and custom alerts for anomaly detection across all services.
+  \item Set up GitHub Actions CI pipelines for backend (Go tests), web (TypeScript/React), and mobile (Flutter APK builds), plus Docker Compose for reproducible dev and production environments.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- TRADEFLOWSN ----
+\projheader{TradeFlowSN}{2025}{Container Logistics SaaS — Go 1.24 \textbar{} React 18 \textbar{} PostgreSQL \textbar{} Docker}
+\begin{itemize}
+  \item Built a fullstack import-export logistics platform deployed live at tradeflowsn.com with 233 automated tests, featuring multi-container tracking with unique codes and complete audit trail.
+  \item Implemented automated multi-currency (EUR/USD/XOF) conversion with real-time Alpha Vantage API integration and rate-locking at transaction time.
+  \item Developed JWT refresh-token rotation, RBAC, and GDPR-compliant audit logging; automated CI/CD with Jenkins executing Go test suites, SonarQube analysis, and Docker image publishing.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- AGILE-FACTORY-KERNEL ----
+\projheader{Agile-Factory-Kernel}{2025}{Multi-Tenant SaaS Boilerplate — Go 1.25 \textbar{} Clean Architecture \textbar{} net/http}
+\begin{itemize}
+  \item Designed a production-grade Go backend boilerplate for multi-tenant SaaS with kernel/platform/modules Clean Architecture layers, decoupling business logic from infrastructure.
+  \item Implemented structured fan-out logging (stdout + JSON audit trail + error-only) using log/slog and middleware chain on Go 1.22+ native HTTP router — zero external framework dependencies.
+\end{itemize}
+
+% ============================================================
+%  EDUCATION
+% ============================================================
+\section*{Education}
+
+\noindent\textbf{Lycee Demba Diop -- Mbour} \hfill 2018 -- 2021\\
+\textit{Baccalaureate in Science (S2)} -- Mathematics \& Physics
+
+% ============================================================
+%  CERTIFICATIONS
+% ============================================================
+\section*{Certifications}
+
+\noindent\textbf{Hedera Certified Developer} \hfill 2025\\
+Hedera Hashgraph -- HCS, HTS
+
+% ============================================================
+%  LANGUAGES
+% ============================================================
+\section*{Languages}
+
+\noindent French (Native) \textbar{} Wolof (Native) \textbar{} English (Professional)
+
+\end{document}

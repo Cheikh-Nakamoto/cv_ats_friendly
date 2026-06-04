@@ -1,0 +1,154 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — Go Backend Engineer (ATS Optimized)
+%  Version: ATS 95+/100 | Single Column | Max 2 Pages
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+% ---- PACKAGES ----
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- SECTION FORMATTING ----
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+% ---- LIST FORMATTING ----
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+% ---- CUSTOM COMMANDS ----
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  HEADER
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Go Backend Engineer \textbar{} Cloud Native \textbar{} Microservices Architecture}\\[4pt]
+  {\small
+    Dakar, Senegal \textbar{} Open to Remote \& Relocation \textbar{}
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com}
+  }\\[2pt]
+  {\small
+    \href{https://linkedin.com/in/cheikh-mounirou-coly-diouf}{linkedin.com/in/cheikh-mounirou-coly-diouf}
+    \textbar{}
+    \href{https://github.com/CheikhNakamoto}{github.com/CheikhNakamoto}
+    \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFESSIONAL SUMMARY
+% ============================================================
+\section*{Professional Summary}
+
+Cloud-native Backend Engineer specializing in Go (Golang), building highly concurrent, robust, and scalable distributed systems. Extensive experience designing RESTful APIs (Gin, Fiber), implementing Clean Architecture, and managing complex background scheduling (Goroutines, Channels). Proven track record delivering production-grade SaaS platforms, logistics systems, and high-frequency data pipelines using PostgreSQL, Redis, and gRPC. Strong focus on zero-downtime deployments via Docker, Kubernetes, and automated CI/CD pipelines.
+
+% ============================================================
+%  TECHNICAL SKILLS
+% ============================================================
+\section*{Technical Skills}
+
+\noindent
+\textbf{Languages:} Go (Golang), TypeScript, SQL, Rust
+
+\noindent
+\textbf{Backend Frameworks:} Gin, Fiber, GORM, gRPC, Protobuf, WebSockets
+
+\noindent
+\textbf{Databases \& Storage:} PostgreSQL, Redis, MinIO (S3-compatible)
+
+\noindent
+\textbf{Architecture:} Clean Architecture, Event-Driven, Microservices, API Gateway, Multi-Tenant Systems
+
+\noindent
+\textbf{DevOps \& Cloud:} Docker, Kubernetes, Jenkins, Nginx, Prometheus, Grafana, Loki, GitHub Actions
+
+\noindent
+\textbf{Testing:} Go Test, Testify, Test-Driven Development (TDD)
+
+% ============================================================
+%  PROJECTS
+% ============================================================
+\section*{Projects}
+
+% ---- TRADEFLOWSN ----
+\projheader{TradeFlowSN}{2025}{Logistics Container Management SaaS Platform}
+\noindent\textit{Stack: Go 1.24 \textbar{} Gin \textbar{} GORM \textbar{} PostgreSQL 15 \textbar{} Redis \textbar{} Jenkins CI/CD \textbar{} React}
+\begin{itemize}
+  \item Architected a high-performance backend API in Go implementing strict Clean Architecture rules to isolate domain logic from external transport layers.
+  \item Developed robust state machines managing complex container shipment lifecycles and automated multi-currency financial conversions.
+  \item Integrated comprehensive security layers including JWT refresh-token rotation, Role-Based Access Control (RBAC), and full audit logging for critical operations.
+  \item Built a comprehensive CI/CD pipeline using Jenkins to orchestrate automated Go testing (Testify), SonarQube quality gates, and Docker image publishing to a private Nexus registry.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- BRVM TRADING ENGINE ----
+\projheader{BRVM Trading Engine}{2025}{Algorithmic Trading \& Market Data Aggregator}
+\noindent\textit{Stack: Go (Fiber) \textbar{} Goroutines \textbar{} gRPC \textbar{} Redis Pub/Sub \textbar{} PostgreSQL (TimescaleDB)}
+\begin{itemize}
+  \item Engineered an ultra-low latency API Gateway in Go (Fiber framework) capable of routing thousands of concurrent HTTP and WebSocket requests from global client applications.
+  \item Developed highly concurrent data collectors leveraging Go Channels and Goroutines to orchestrate parallel HTTP scraping and CSV parsing tasks across multiple financial data sources.
+  \item Built a robust scheduler (`robfig/cron`) governing background jobs for real-time data ingestion, cache TTL invalidation, and automated alerts pushing via Firebase and SendGrid.
+  \item Interfaced the Go API layer with a Rust execution engine via strict gRPC and Protobuf definitions for bi-directional, high-speed streaming of calculated financial signals.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- KAY-POINT ----
+\projheader{Kay-Point}{2024}{Multi-Tenant Institutional SaaS Backend}
+\noindent\textit{Stack: Go (Gin) \textbar{} PostgreSQL 16 \textbar{} Redis 7 \textbar{} MinIO \textbar{} Docker \textbar{} Kubernetes}
+\begin{itemize}
+  \item Designed a multi-tenant SaaS backend isolating administrative data logically within PostgreSQL, enabling secure deployment for distinct educational government bodies.
+  \item Implemented complex Haversine formula logic natively in Go to validate GPS coordinate checkpoints in real-time with sub-millisecond response latency.
+  \item Architected a hybrid document storage solution abstracting transactional data to PostgreSQL and media file assets to an S3-compatible MinIO object store.
+\end{itemize}
+
+% ============================================================
+%  EDUCATION
+% ============================================================
+\section*{Education}
+
+\noindent\textbf{01 Talent Senegal -- Zone 01 Dakar} \hfill Jan 2023 -- 2026\\
+\textit{Full-Stack Developer Program}\\
+Comprehensive peer-to-peer engineering curriculum focusing on scalable backend design, cloud-native deployments, and advanced Go programming.
+
+\vspace{3pt}
+
+\noindent\textbf{Lyce Demba Diop  -- Mbour} \hfill 2018 -- 2021\\
+\textit{Bachelor's program in general science S2}
+
+% ============================================================
+%  LANGUAGES
+% ============================================================
+\section*{Languages}
+
+\noindent French (Native) \textbar{} Wolof (Native) \textbar{} English (Professional)
+
+\end{document}

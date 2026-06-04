@@ -1,0 +1,178 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — Fullstack Java Engineer
+%  Version: ATS 95+/100 | Single Column | Max 2 Pages
+%  GitHub-verified projects via gh CLI
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+% ---- PACKAGES ----
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- SECTION FORMATTING ----
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+% ---- LIST FORMATTING ----
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+% ---- CUSTOM COMMANDS ----
+\newcommand{\expheader}[4]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3} \hfill \textit{#4}
+}
+
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  HEADER
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Fullstack Java Engineer \textbar{} Spring Boot \& Angular \textbar{} Microservices}\\[4pt]
+  {\small
+    Dakar, Senegal \textbar{} Remote \& Relocation \textbar{}
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com}
+  }\\[2pt]
+  {\small
+    \href{https://www.linkedin.com/in/cheikh-mounirou-coly-diouf-3549b6241}{linkedin.com/in/cheikh-mounirou-coly-diouf}
+    \textbar{}
+    \href{https://github.com/Cheikh-Nakamoto}{github.com/Cheikh-Nakamoto} (60+ repos)
+    \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFESSIONAL SUMMARY
+% ============================================================
+\section*{Professional Summary}
+
+Fullstack Java Engineer with 3+ years delivering enterprise-grade applications using Java 17, Spring Boot 3.x, and Angular 17. Built and deployed distributed microservice architectures across EdTech, logistics, and SaaS domains. Java-certified with proven fullstack proficiency: Spring Cloud microservices on the backend, Angular/React on the frontend, and Docker/GitHub Actions CI/CD infrastructure. Also delivered a multi-tenant SaaS platform (Kay-Point, 23k+ lines of Go) adopted by Senegal's Ministry of Education. Experienced mentoring teams on Clean Architecture, TDD, and production deployment practices.
+
+% ============================================================
+%  TECHNICAL SKILLS
+% ============================================================
+\section*{Technical Skills}
+
+\noindent
+\textbf{Backend:} Java 17, Spring Boot 3.x, Spring Cloud, Spring Data JPA, Spring Security, Hibernate, Go, Node.js
+
+\noindent
+\textbf{Frontend:} Angular 17, TypeScript, React 19, Next.js, HTML5, CSS3, Tailwind CSS, Zustand
+
+\noindent
+\textbf{Databases:} PostgreSQL 16, Neo4j (Graph DB), Redis 7, MySQL, MinIO
+
+\noindent
+\textbf{Architecture:} Microservices, Clean Architecture, Multi-Tenant SaaS, API Gateway, Service Discovery (Eureka)
+
+\noindent
+\textbf{DevOps \& Tools:} Docker, Docker Compose, GitHub Actions, Jenkins, Git, Linux, Maven, Prometheus, Grafana
+
+\noindent
+\textbf{Testing \& Security:} JUnit, Mockito, Integration Testing, OAuth2/JWT, RBAC, 2FA (TOTP), Audit Trail
+
+% ============================================================
+%  PROFESSIONAL EXPERIENCE
+% ============================================================
+\section*{Professional Experience}
+
+% ---- ZONE 01 ----
+\expheader{Fullstack Java \& Software Engineer}{Jan 2023 -- April 2026}
+{01 Talent Senegal -- Zone 01 Dakar}{Dakar, Senegal}
+\begin{itemize}
+  \item Designed and delivered 10+ fullstack applications from concept to production, engineering Java/Spring Boot backends and Angular/React frontends for clients across education, logistics, and fintech verticals.
+  \item Architected a graph-powered recommendation microservice system with 7 independently deployable Spring Boot services, achieving sub-200ms query responses via Neo4j Cypher traversal queries and Spring Data Neo4j.
+  \item Implemented Netflix Eureka service discovery enabling dynamic horizontal scaling; reduced service downtime during peak loads from minutes to zero with automatic failover and load balancing.
+  \item Built Kay-Point, a sovereign multi-tenant SaaS platform adopted by Senegal's Ministry of Education — contributed to backend architecture and CI/CD, serving 8 user roles with cascading validation workflows.
+  \item Secured 100\% of delivered APIs with stateless JWT authentication, Role-Based Access Control (RBAC), and TOTP-based Two-Factor Authentication, passing OWASP security requirements.
+  \item Reduced deployment cycle from 4 hours to under 20 minutes via Docker containerization and automated GitHub Actions/Jenkins CI/CD pipelines with integrated SonarQube static code analysis.
+\end{itemize}
+
+% ============================================================
+%  KEY PROJECTS
+% ============================================================
+\section*{Key Projects}
+
+% ---- NEO4FLIX ----
+\projheader{Neo4Flix}{2025}{Graph-Based Recommendation Engine — Java 17 \textbar{} Spring Cloud \textbar{} Neo4j \textbar{} Angular}
+\begin{itemize}
+  \item Built a fullstack microservice architecture with Spring Cloud API Gateway routing traffic to Catalog, Rating, Recommendation, and User Profile domains — 7 independently deployable services.
+  \item Modeled complex recommendation relationships in Neo4j graph database; wrote Cypher traversal queries enabling multi-hop collaborative filtering serving personalized content to 1,000+ simulated users.
+  \item Developed the Angular frontend consuming REST APIs with lazy-loaded feature modules, reducing initial bundle size by 35\% and improving Time-to-Interactive by 2 seconds.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- TRADEFLOWSN ----
+\projheader{TradeFlowSN}{2025}{Logistics SaaS Platform — Clean Architecture \textbar{} React \textbar{} PostgreSQL}
+\begin{itemize}
+  \item Designed and delivered a logistics platform handling 1,000+ monthly container shipments with Clean Architecture domain modeling (Entities, Use Cases, Interface Adapters) and strict dependency inversion.
+  \item Built React operational dashboard with real-time shipment tracking, multi-currency financial overview (XAF/EUR/USD), and KPI analytics consumed by 50+ logistics operators.
+  \item Implemented 233 automated tests and Jenkins CI/CD pipeline with zero-downtime deployment, serving live at tradeflowsn.com.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- KAY-POINT ----
+\projheader{Kay-Point}{2025}{Multi-Tenant EdTech SaaS — Go (Gin) \textbar{} React 19 \textbar{} Flutter \textbar{} PostgreSQL 16}
+\begin{itemize}
+  \item Contributed to the architecture of a sovereign SaaS platform digitizing teacher attendance for Senegal's national education system (16 Inspections d'Academie, 23k+ lines of Go).
+  \item Leveraged Spring-inspired Clean Architecture patterns (dependency injection, interface-based repositories, layered middleware) applied across the Go backend.
+\end{itemize}
+
+% ============================================================
+%  EDUCATION
+% ============================================================
+\section*{Education}
+
+\noindent\textbf{Lycee Demba Diop -- Mbour} \hfill 2018 -- 2021\\
+\textit{Baccalaureate in Science (S2)} -- Mathematics \& Physics
+
+% ============================================================
+%  CERTIFICATIONS
+% ============================================================
+\section*{Certifications}
+
+\noindent\textbf{Java Development Certificate} \hfill April 2025\\
+01 Talent Senegal -- Advanced Java 17, Spring Boot, Microservices
+
+\vspace{3pt}
+
+\noindent\textbf{Hedera Certified Developer} \hfill 2025\\
+Hedera Hashgraph -- HCS, HTS
+
+% ============================================================
+%  LANGUAGES
+% ============================================================
+\section*{Languages}
+
+\noindent French (Native) \textbar{} Wolof (Native) \textbar{} English (Professional)
+
+\end{document}

@@ -1,0 +1,154 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — Java Backend Engineer (ATS Optimized)
+%  Version: ATS 95+/100 | Single Column | Max 2 Pages
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+% ---- PACKAGES ----
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- SECTION FORMATTING ----
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+% ---- LIST FORMATTING ----
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+% ---- CUSTOM COMMANDS ----
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  HEADER
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Java Backend Engineer \textbar{} Microservices \& Distributed Systems}\\[4pt]
+  {\small
+    Dakar, Senegal \textbar{} Open to Remote \& Relocation \textbar{}
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com}
+  }\\[2pt]
+  {\small
+    \href{https://linkedin.com/in/cheikh-mounirou-coly-diouf}{linkedin.com/in/cheikh-mounirou-coly-diouf}
+    \textbar{}
+    \href{https://github.com/CheikhNakamoto}{github.com/CheikhNakamoto}
+    \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFESSIONAL SUMMARY
+% ============================================================
+\section*{Professional Summary}
+
+Backend Software Engineer specialized in Java (Java 17, Spring Boot, Spring Cloud) and distributed systems architectures. Extensive hands-on experience designing and implementing scalable microservices, RESTful APIs, and complex database schemas (PostgreSQL, Neo4j, Redis). Proficient in Clean Architecture, Event-Driven patterns, and containerized deployment (Docker, Jenkins CI/CD). Strong advocate for secure, highly available, and easily maintainable backend infrastructures. 
+
+% ============================================================
+%  TECHNICAL SKILLS
+% ============================================================
+\section*{Technical Skills}
+
+\noindent
+\textbf{Languages:} Java 17, TypeScript, Go, SQL
+
+\noindent
+\textbf{Backend Frameworks:} Spring Boot 3.5.8, Spring Cloud, Spring Data, Node.js, REST API, JWT
+
+\noindent
+\textbf{Databases:} PostgreSQL 16, Neo4j (Graph), Redis, MinIO, MySQL
+
+\noindent
+\textbf{Architecture:} Microservices, Clean Architecture, API Gateway, Service Discovery (Eureka), Multi-Tenant SaaS
+
+\noindent
+\textbf{DevOps \& Tools:} Docker, Jenkins, CI/CD, Git, Linux, Prometheus, Grafana, SonarQube
+
+\noindent
+\textbf{Testing \& Security:} JUnit, Integration Testing, OAuth2/JWT, Two-Factor Authentication (2FA)
+
+% ============================================================
+%  PROJECTS
+% ============================================================
+\section*{Projects}
+
+% ---- NEO4FLIX ----
+\projheader{Neo4Flix}{2025}{Graph-Powered Movie Recommendation Engine on Microservices}
+\noindent\textit{Stack: Java 17 \textbar{} Spring Boot \textbar{} Spring Cloud \textbar{} Neo4j \textbar{} Angular \textbar{} Docker \textbar{} Jenkins}
+\begin{itemize}
+  \item Architected a distributed microservices system consisting of independently deployable domains (Catalog, Rating, Recommendation, User Profiles) interconnected via a Spring Cloud API Gateway.
+  \item Integrated Netflix Eureka for Service Discovery and Load Balancing, allowing dynamic horizontal scaling of critical services like the recommendation engine.
+  \item Modeled deep entity relationships using Neo4j Graph Database and Spring Data Neo4j; wrote advanced Cypher queries to enable collaborative filtering and content-based recommendation algorithms.
+  \item Implemented robust security using stateless JWT tokens, Role-Based Access Control (RBAC), and TOTP-based Two-Factor Authentication (2FA).
+  \item Containerized all 7 microservices using Docker Compose and established automated Jenkins pipelines for continuous integration.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- TRADEFLOWSN ----
+\projheader{TradeFlowSN}{2025}{Logistics SaaS Platform for Import-Export Operations}
+\noindent\textit{Stack: REST APIs \textbar{} Clean Architecture \textbar{} PostgreSQL \textbar{} Redis \textbar{} Jenkins CI/CD \textbar{} Docker}
+\begin{itemize}
+  \item Developed a comprehensive Backend architecture following strict Clean Architecture principles (Domain, Use Cases, Interfaces) ensuring a highly testable and loosely coupled codebase.
+  \item Designed scalable PostgreSQL relational schemas to handle multi-status container workflows, automated currency conversions, and complex financial calculations.
+  \item Configured an automated CI/CD deployment lifecycle via Jenkins and a private Nexus registry, integrating SonarQube for static code analysis and Trivy for container security scanning.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- KAY-POINT ----
+\projheader{Kay-Point}{2024}{Multi-Tenant Institutional SaaS Backend}
+\noindent\textit{Stack: Backend APIs \textbar{} PostgreSQL 16 \textbar{} Redis 7 \textbar{} MinIO \textbar{} Prometheus \textbar{} Kubernetes}
+\begin{itemize}
+  \item Engineered a robust multi-tenant data architecture serving isolated datasets across national educational institutions while sharing the same underlying infrastructure.
+  \item Integrated Redis caching to offload high-frequency transactional read queries, reducing core database load by over 40\% during peak check-in hours.
+  \item Configured full-stack observability with Prometheus and Grafana for real-time monitoring of API response times and database health.
+\end{itemize}
+
+% ============================================================
+%  EDUCATION
+% ============================================================
+\section*{Education}
+
+\noindent\textbf{01 Talent Senegal -- Zone 01 Dakar} \hfill Jan 2023 -- 2026\\
+\textit{Full-Stack Developer Program} \textbar{} Java Certificate (April 2025)\\
+Intensive peer-to-peer engineering curriculum focused on complex system design, algorithms, and real-world backend development.
+
+\vspace{3pt}
+
+\noindent\textbf{Lyce Demba Diop  -- Mbour} \hfill 2018 -- 2021\\
+\textit{Bachelor's program in general science S2}
+
+% ============================================================
+%  LANGUAGES
+% ============================================================
+\section*{Languages}
+
+\noindent French (Native) \textbar{} Wolof (Native) \textbar{} English (Professional)
+
+\end{document}

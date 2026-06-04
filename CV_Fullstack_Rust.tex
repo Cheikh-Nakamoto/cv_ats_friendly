@@ -1,0 +1,172 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — Fullstack Rust Engineer
+%  Version: ATS 95+/100 | Single Column | Max 2 Pages
+%  GitHub-verified projects via gh CLI
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+% ---- PACKAGES ----
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- SECTION FORMATTING ----
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+% ---- LIST FORMATTING ----
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+% ---- CUSTOM COMMANDS ----
+\newcommand{\expheader}[4]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3} \hfill \textit{#4}
+}
+
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  HEADER
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Fullstack Rust Engineer \textbar{} Systems \& Performance \textbar{} Distributed Systems}\\[4pt]
+  {\small
+    Dakar, Senegal \textbar{} Remote \& Relocation \textbar{}
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com}
+  }\\[2pt]
+  {\small
+    \href{https://www.linkedin.com/in/cheikh-mounirou-coly-diouf-3549b6241}{linkedin.com/in/cheikh-mounirou-coly-diouf}
+    \textbar{}
+    \href{https://github.com/Cheikh-Nakamoto}{github.com/Cheikh-Nakamoto} (60+ repos)
+    \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFESSIONAL SUMMARY
+% ============================================================
+\section*{Professional Summary}
+
+Fullstack Rust Engineer with 3+ years building high-performance backend systems, CLI tools, and fullstack platforms. Expert in async Rust (Tokio, Axum) and memory-safe concurrency (Rayon). Built a 7-starred AI-powered project scaffolding tool (Generateur-d-architecture) with Slint GUI and Google Gemini integration. Engineered a multi-service trading platform with a Rust computation core processing 100k+ data points hourly across 66 financial tickers — 10x faster than Python. Fullstack capability with TypeScript/React, Next.js, and Flutter for frontend. Strong focus on zero-cost abstractions, fearless concurrency, and systems-level performance.
+
+% ============================================================
+%  TECHNICAL SKILLS
+% ============================================================
+\section*{Technical Skills}
+
+\noindent
+\textbf{Backend:} Rust, Tokio, Axum, Rayon, Serde, Cargo, Go, C, Node.js
+
+\noindent
+\textbf{Frontend:} TypeScript, React 19, Next.js, React Native, Flutter, HTML5, CSS3, Tailwind CSS
+
+\noindent
+\textbf{Databases \& Messaging:} PostgreSQL, TimescaleDB, Redis (Pub/Sub \& Streams), Neo4j, MinIO
+
+\noindent
+\textbf{Architecture:} Clean Architecture, Microservices, Event-Driven, API Gateway, Multi-Tenant SaaS
+
+\noindent
+\textbf{DevOps \& Tools:} Docker, Docker Compose, GitHub Actions, Linux, Git, CI/CD, Prometheus, Grafana
+
+\noindent
+\textbf{Testing:} Unit Testing, Integration Testing, Benchmarking (Criterion), TDD
+
+% ============================================================
+%  PROFESSIONAL EXPERIENCE
+% ============================================================
+\section*{Professional Experience}
+
+% ---- ZONE 01 ----
+\expheader{Fullstack Rust \& Systems Engineer}{Jan 2023 -- April 2026}
+{01 Talent Senegal -- Zone 01 Dakar}{Dakar, Senegal}
+\begin{itemize}
+  \item Delivered 10+ fullstack applications across fintech and systems programming, using Rust for performance-critical services and TypeScript/React for client interfaces.
+  \item Built and published Generateur-d-architecture, a Rust desktop application earning 7 GitHub stars, featuring Material Design 3 GUI (Slint) with dark/light mode, Google Gemini AI integration for intelligent project scaffolding, and CLI mode — downloaded via GitHub Releases.
+  \item Engineered a multi-service trading platform with a Rust computation core (Tokio + Rayon) computing 7 technical indicators in parallel across 66 financial tickers — 10x faster than equivalent Python — integrated with a Go API Gateway and Flutter dashboard.
+  \item Also delivered Kay-Point, a sovereign multi-tenant Go SaaS platform for Senegal's Ministry of Education (23k+ lines of Go, React 19, Flutter), demonstrating cross-stack proficiency and fullstack ownership.
+  \item Mentored 6 developers on Rust fundamentals: ownership, borrowing, lifetimes, and async patterns (Tokio), conducting weekly code reviews and pair programming sessions.
+  \item Established automated Docker-based CI/CD with GitHub Actions ensuring reproducible builds across development, staging, and production environments.
+\end{itemize}
+
+% ============================================================
+%  KEY PROJECTS
+% ============================================================
+\section*{Key Projects}
+
+% ---- GENERATEUR-D-ARCHITECTURE ----
+\projheader{Generateur-d'architecture}{2025}{AI-Powered Project Scaffolder — Rust \textbar{} Slint GUI \textbar{} Gemini API \textbar{} 7 GitHub Stars}
+\begin{itemize}
+  \item Built a fullstack Rust desktop application with Material Design 3 GUI (Slint) that generates complete project structures from README descriptions using Google Gemini 2.0 Flash AI model.
+  \item Implemented interactive CLI mode with structured logging (RUST\_LOG levels: trace through error), persistent YAML configuration, and pre-built templates for Rust, Python, Web, CLI, and Microservice projects.
+  \item Published via GitHub Releases; the tool eliminates manual project scaffolding, reducing setup time from 30 minutes to under 10 seconds.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- BRVM TRADING ENGINE ----
+\projheader{Trading Engine — BRVM}{2025}{Algorithmic Trading Platform — Rust \textbar{} Tokio \textbar{} Rayon \textbar{} TimescaleDB}
+\begin{itemize}
+  \item Engineered the core quantitative calculation engine in Rust computing technical indicators (SMA, EMA, RSI, MACD, Bollinger, OBV, ATR) concurrently across 66 tickers using Rayon data parallelism.
+  \item Designed high-performance inter-service communication between the Rust engine and Go API Gateway (Fiber), achieving sub-50ms latency under 1,000 concurrent WebSocket connections.
+  \item Architected time-series storage with TimescaleDB hypertables on PostgreSQL, enabling sub-second aggregation queries over months of historical tick data with automatic partition management.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- KAY-POINT ----
+\projheader{Kay-Point}{2025}{Multi-Tenant EdTech SaaS — Go (Gin) \textbar{} React 19 \textbar{} Flutter \textbar{} PostgreSQL 16}
+\begin{itemize}
+  \item Contributed to the architecture of a sovereign SaaS platform for Senegal's Ministry of Education — 23k+ lines of Go, 8 hierarchical user roles, Haversine geolocation check-in, Prometheus/Grafana/Loki monitoring.
+\end{itemize}
+
+% ============================================================
+%  EDUCATION
+% ============================================================
+\section*{Education}
+
+\noindent\textbf{Lycee Demba Diop -- Mbour} \hfill 2018 -- 2021\\
+\textit{Baccalaureate in Science (S2)} -- Mathematics \& Physics
+
+% ============================================================
+%  CERTIFICATIONS
+% ============================================================
+\section*{Certifications}
+
+\noindent\textbf{Hedera Certified Developer} \hfill 2025\\
+Hedera Hashgraph -- HCS, HTS
+
+% ============================================================
+%  LANGUAGES
+% ============================================================
+\section*{Languages}
+
+\noindent French (Native) \textbar{} Wolof (Native) \textbar{} English (Professional)
+
+\end{document}

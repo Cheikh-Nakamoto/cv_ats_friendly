@@ -1,0 +1,193 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — Optimized ATS Resume
+%  Version: ATS 95+/100 | Single Column | Max 2 Pages
+%  Compatible: Overleaf, pdflatex, ATS parsers
+%  Last updated: 2025
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+% ---- PACKAGES ----
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- SECTION FORMATTING ----
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+% ---- LIST FORMATTING ----
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+% ---- CUSTOM COMMANDS ----
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  HEADER
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Backend Engineer \textbar{} Full-Stack Developer \textbar{} Blockchain Engineer}\\[4pt]
+  {\small
+    Dakar, Senegal \textbar{} Open to Remote \& Relocation \textbar{}
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com}
+  }\\[2pt]
+  {\small
+    \href{https://linkedin.com/in/cheikh-mounirou-coly-diouf}{linkedin.com/in/cheikh-mounirou-coly-diouf}
+    \textbar{}
+    \href{https://github.com/CheikhNakamoto}{github.com/CheikhNakamoto}
+    \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFESSIONAL SUMMARY
+% ============================================================
+\section*{Professional Summary}
+
+Backend and Full-Stack Software Engineer specializing in Go, Java (Spring Boot), TypeScript, and Rust. Hedera Certified Developer (2025) with hands-on experience designing distributed systems, multi-tenant SaaS platforms, and decentralized applications. Built microservice architectures using event-driven patterns (Kafka), RESTful APIs, and containerization (Docker). Delivered end-to-end systems across healthcare, logistics, and blockchain domains. Seeking remote or international backend, full-stack, or blockchain engineering opportunities.
+
+% ============================================================
+%  TECHNICAL SKILLS
+% ============================================================
+\section*{Technical Skills}
+
+\noindent
+\textbf{Languages:} Go, Java, TypeScript, JavaScript, Rust, Python, C
+
+\noindent
+\textbf{Backend:} Gin (Go), Spring Boot, Axum (Rust), Node.js, REST API, Spring Cloud, JWT
+
+\noindent
+\textbf{Frontend:} React, Next.js, Angular, Flutter, React Native
+
+\noindent
+\textbf{Databases:} PostgreSQL, MongoDB, Neo4j, Redis, MySQL, SQLite
+
+\noindent
+\textbf{Architecture:} Microservices, Event-Driven Architecture, Kafka, API Gateway, Multi-Tenant SaaS, Clean Architecture, Distributed Systems
+
+\noindent
+\textbf{Blockchain:} Solidity, Hardhat, Hedera (HCS, HTS, HBAR), Smart Contracts, Web3, Bitcoin P2P
+
+\noindent
+\textbf{DevOps \& Tools:} Docker, Git, GitHub, Jenkins, CI/CD, Linux, SonarQube, Nexus, MinIO
+
+\noindent
+\textbf{Testing:} Unit Testing, Integration Testing
+
+% ============================================================
+%  PROJECTS
+% ============================================================
+\section*{Projects}
+
+% ---- KAY-POINT ----
+\projheader{Kay-Point}{2025}{Multi-Tenant SaaS Platform for Institutional Attendance Management}
+\noindent\textit{Stack: Go \textbar{} Gin \textbar{} React \textbar{} Flutter \textbar{} PostgreSQL \textbar{} Redis \textbar{} MinIO}
+\begin{itemize}
+  \item Designed and implemented a multi-tenant SaaS platform enabling schools to onboard as isolated tenants on shared infrastructure, enforcing strict data isolation at the database layer to guarantee security across tenants.
+  \item Built a real-time geolocation validation API in Go (Gin) processing teacher attendance check-ins with GPS perimeter enforcement; applied Redis caching to offload high-frequency read queries from PostgreSQL and reduce API response latency.
+  \item Architected a hybrid storage layer using PostgreSQL for transactional records and MinIO for document assets, with JWT-based tenant-scoped access control enforced across all resources.
+  \item Delivered a unified RESTful API consumed by both a React web dashboard (administrators) and a Flutter mobile application (teachers), maintaining a consistent data contract across both clients.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- AFRIORACLE ----
+\projheader{AfriOracle Network}{2025}{Decentralized Oracle Infrastructure for West African Financial Markets}
+\noindent\textit{Stack: Solidity \textbar{} Hardhat \textbar{} Rust (Axum) \textbar{} Next.js \textbar{} React Native}
+\begin{itemize}
+  \item Designed a decentralized oracle network providing tamper-resistant on-chain data feeds for Ethereum-compatible smart contracts, targeting real-world financial data aggregation for under-served West African markets.
+  \item Built an off-chain aggregation engine in Rust (Axum) collecting, validating, and batching external financial data before submitting cryptographically signed proofs to Solidity contracts, minimizing gas costs versus fully on-chain computation.
+  \item Implemented a hybrid on-chain/off-chain architecture: Solidity contracts (deployed via Hardhat) handle data anchoring and dispute resolution; Rust services manage computation-intensive aggregation workflows.
+  \item Developed a Next.js dashboard and React Native mobile client for oracle data visualization and subscription management.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- NEO4FLIX ----
+\projheader{Neo4Flix}{2025}{Graph-Powered Movie Recommendation Engine on Microservices}
+\noindent\textit{Stack: Java 17 \textbar{} Spring Boot \textbar{} Spring Cloud \textbar{} Neo4j \textbar{} Angular \textbar{} Docker}
+\begin{itemize}
+  \item Architected a microservice system with independently deployable services (catalog, recommendations, user profiles) communicating through a Spring Cloud API Gateway, reducing inter-service coupling.
+  \item Modeled movie relationship graphs in Neo4j and implemented Cypher-based traversal queries enabling collaborative filtering and multi-hop recommendation paths not achievable with relational databases.
+  \item Configured service discovery with Netflix Eureka, enabling independent horizontal scaling of the recommendation engine without impacting other services.
+  \item Containerized all services with Docker Compose for reproducible local development and a deployment-ready configuration.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- TRADEFLOWSN ----
+\projheader{TradeFlowSN}{2025}{Container Logistics Management Platform for Import-Export Operations}
+\noindent\textit{Stack: Go \textbar{} Node.js \textbar{} TypeScript \textbar{} React}
+\begin{itemize}
+  \item Built a logistics platform tracking container shipment lifecycle events (import, transit, clearance, export), providing operations teams with a centralized real-time view of cross-border freight.
+  \item Designed a Go backend API handling container state transitions with a RESTful interface consumed by a React dashboard; implemented Node.js microservices for third-party customs API integrations.
+  \item Delivered a multi-currency conversion module using live exchange rate APIs and an analytics dashboard aggregating container flow metrics for operational decision-making.
+\end{itemize}
+
+\vspace{3pt}
+
+% ---- FADJMA ----
+\projheader{Fadjma Healthcare Platform}{2025 -- Hackathon}{Blockchain-Based Healthcare Record Traceability on Hedera HCS}
+\noindent\textit{Stack: Node.js \textbar{} React \textbar{} Hedera HCS \textbar{} Docker \textbar{} SQLite}
+\begin{itemize}
+  \item Developed a healthcare record traceability application on the Hedera Consensus Service (HCS), enabling tamper-proof, auditable health event submissions on a public distributed ledger with sub-5-second consensus finality.
+  \item Integrated the Hedera SDK to submit and query medical events as consensus messages, recording over \textbf{500 transactions} on the Hedera testnet during the demonstration period.
+  \item Built a RESTful Node.js API and a React frontend for healthcare workers to submit, trace, and verify patient records; used Docker for rapid deployment under hackathon time constraints.
+\end{itemize}
+
+% ============================================================
+%  EDUCATION
+% ============================================================
+\section*{Education}
+
+\noindent\textbf{Lyce Demba Diop  -- Mbour} \hfill 2018 -- 2021\\
+\textit{Bachelor's program in general science S2} \textbar{} 
+
+\vspace{3pt}
+
+\noindent\textbf{01 Talent Senegal -- Zone 01 Dakar} \hfill Jan 2023 -- 2026\\
+\textit{Full-Stack Developer Program} \textbar{} Java Certificate, April 2025\\
+Project-based, collaborative engineering curriculum (Zone 01 international network)
+
+% ============================================================
+%  CERTIFICATIONS
+% ============================================================
+\section*{Certifications}
+
+\noindent\textbf{Hedera Developer Certification} \hfill 2025\\
+Hedera Hashgraph -- HCS, HTS, HBAR, Smart Contracts, Solidity
+
+% ============================================================
+%  LANGUAGES
+% ============================================================
+\section*{Languages}
+
+\noindent French (Native) \textbar{} Wolof (Native) \textbar{} English (Professional)
+
+\end{document}
