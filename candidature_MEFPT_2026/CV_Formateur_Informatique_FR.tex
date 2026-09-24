@@ -1,0 +1,190 @@
+% ============================================================
+%  Cheikh Mounirou Coly Diouf — CV détaillé (français)
+%  Candidature : recrutement de formateurs — Ministère de l'Emploi
+%  et de la Formation professionnelle et technique (MEFPT), 2026
+% ============================================================
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[top=1.1cm, bottom=1.1cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\pagestyle{empty}
+
+% ---- A ADAPTER : spécialité choisie dans le tableau de l'avis ----
+\newcommand{\specialite}{Informatique -- Développement logiciel et web}
+
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\vspace{-2pt}\rule{\linewidth}{0.6pt}]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{
+  leftmargin=1.5em,
+  topsep=2pt,
+  itemsep=1.5pt,
+  parsep=0pt,
+  label=\textbullet
+}
+
+\newcommand{\projheader}[3]{%
+  \noindent\textbf{#1} \hfill \textit{#2}\\
+  \noindent\textit{#3}
+}
+
+\begin{document}
+
+% ============================================================
+%  EN-TÊTE
+% ============================================================
+\begin{center}
+  {\LARGE\textbf{Cheikh Mounirou Coly Diouf}}\\[4pt]
+  {\normalsize Candidat formateur -- Spécialité : \specialite}\\[4pt]
+  {\small
+    Nationalité sénégalaise \textbar{} Dakar, Sénégal \textbar{}
+    Disponible pour servir sur l'ensemble du territoire national
+  }\\[2pt]
+  {\small
+    +221 778 879 040 \textbar{}
+    \href{mailto:feppdougou@gmail.com}{feppdougou@gmail.com} \textbar{}
+    \href{https://github.com/CheikhNakamoto}{github.com/CheikhNakamoto} \textbar{}
+    \href{https://portifolio.cheikhmodiouf.org/}{portifolio.cheikhmodiouf.org}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% ============================================================
+%  PROFIL
+% ============================================================
+\section*{Profil}
+
+Développeur Full-Stack et Backend (Go, Java/Spring Boot, TypeScript, Rust), formé par la pédagogie par projets et par les pairs de Zone 01 Dakar (01 Talent Sénégal). Certifié Hedera Developer (2025). Expérience concrète de la conception, du développement et du déploiement d'applications complètes (API REST, microservices, bases de données, applications web et mobiles, conteneurisation Docker). Habitué à l'apprentissage collaboratif, à l'évaluation par les pairs et à l'explication de concepts techniques. Souhaite mettre ces compétences au service de la formation professionnelle et technique des jeunes Sénégalais.
+
+% ============================================================
+%  FORMATION
+% ============================================================
+\section*{Formation}
+
+\noindent\textbf{01 Talent Sénégal -- Zone 01 Dakar} \hfill Janv. 2023 -- 2026\\
+\textit{Programme Développeur Full-Stack} \textbar{} Certificat Java, avril 2025
+\begin{itemize}
+  \item Cursus intensif fondé sur les projets et le travail en équipe (réseau international Zone 01).
+  \item Évaluation par les pairs : revue de code, correction et accompagnement d'autres apprenants sur leurs projets.
+  \item Modules : algorithmique, programmation (Go, Java, JavaScript/TypeScript, Rust), web, bases de données, DevOps, blockchain.
+\end{itemize}
+
+\vspace{3pt}
+
+\noindent\textbf{Lycée Demba Diop -- Mbour} \hfill 2018 -- 2021\\
+\textit{Baccalauréat scientifique, série S2}
+
+% ============================================================
+%  CERTIFICATIONS
+% ============================================================
+\section*{Certifications}
+
+\noindent\textbf{Hedera Developer Certification} \hfill 2025\\
+Hedera Hashgraph -- HCS, HTS, HBAR, contrats intelligents, Solidity
+
+\vspace{2pt}
+\noindent\textbf{Certificat Java -- Zone 01 Dakar} \hfill Avril 2025
+
+% ============================================================
+%  COMPÉTENCES TECHNIQUES (ENSEIGNABLES)
+% ============================================================
+\section*{Compétences techniques}
+
+\noindent\textbf{Programmation :} Go, Java, TypeScript, JavaScript, Rust, Python, C
+
+\noindent\textbf{Développement backend :} Spring Boot, Spring Cloud, Gin (Go), Axum (Rust), Node.js, API REST, JWT
+
+\noindent\textbf{Développement frontend et mobile :} React, Next.js, Angular, Flutter, React Native
+
+\noindent\textbf{Bases de données :} PostgreSQL, MySQL, MongoDB, Neo4j, Redis, SQLite
+
+\noindent\textbf{Architecture logicielle :} microservices, architecture événementielle (Kafka), API Gateway, SaaS multi-tenant, Clean Architecture
+
+\noindent\textbf{Systèmes, DevOps et outils :} Linux, Docker, Git/GitHub, Jenkins, CI/CD, SonarQube, Nexus, MinIO
+
+\noindent\textbf{Blockchain :} Solidity, Hardhat, Hedera (HCS, HTS), contrats intelligents, Web3
+
+\noindent\textbf{Qualité :} tests unitaires et d'intégration, revue de code
+
+% ============================================================
+%  PARCOURS PROFESSIONNEL / RÉALISATIONS
+% ============================================================
+\section*{Parcours professionnel -- Projets réalisés}
+
+\projheader{Kay-Point}{2025}{Plateforme SaaS multi-établissements de gestion de présence des enseignants}
+\noindent\textit{Technologies : Go (Gin) \textbar{} React \textbar{} Flutter \textbar{} PostgreSQL \textbar{} Redis \textbar{} MinIO}
+\begin{itemize}
+  \item Conception d'une plateforme permettant à des établissements scolaires de gérer la présence de leurs enseignants, chaque établissement disposant d'un espace isolé et sécurisé.
+  \item Développement d'une API de pointage par géolocalisation (vérification du périmètre GPS de l'établissement), avec mise en cache Redis pour réduire les temps de réponse.
+  \item Application web d'administration (React) et application mobile pour les enseignants (Flutter) reposant sur une API REST commune.
+\end{itemize}
+
+\vspace{3pt}
+
+\projheader{Neo4Flix}{2025}{Moteur de recommandation de films en architecture microservices}
+\noindent\textit{Technologies : Java 17 \textbar{} Spring Boot \textbar{} Spring Cloud \textbar{} Neo4j \textbar{} Angular \textbar{} Docker}
+\begin{itemize}
+  \item Architecture en microservices indépendants (catalogue, recommandations, profils) reliés par une passerelle API Spring Cloud et un annuaire de services Eureka.
+  \item Modélisation des relations entre films dans une base orientée graphe (Neo4j) et requêtes Cypher de recommandation.
+  \item Conteneurisation de l'ensemble des services avec Docker Compose.
+\end{itemize}
+
+\vspace{3pt}
+
+\projheader{TradeFlowSN}{2025}{Plateforme de gestion logistique de conteneurs (import-export)}
+\noindent\textit{Technologies : Go \textbar{} Node.js \textbar{} TypeScript \textbar{} React}
+\begin{itemize}
+  \item Suivi du cycle de vie des conteneurs (import, transit, dédouanement, export) avec tableau de bord en temps réel.
+  \item API backend en Go, microservices Node.js d'intégration avec des services douaniers tiers, module de conversion multi-devises.
+\end{itemize}
+
+\vspace{3pt}
+
+\projheader{AfriOracle Network}{2025}{Infrastructure d'oracle décentralisé pour les marchés financiers ouest-africains}
+\noindent\textit{Technologies : Solidity \textbar{} Hardhat \textbar{} Rust (Axum) \textbar{} Next.js \textbar{} React Native}
+\begin{itemize}
+  \item Moteur d'agrégation en Rust validant des données financières externes avant leur ancrage dans des contrats intelligents Solidity.
+  \item Tableau de bord web (Next.js) et application mobile (React Native) de visualisation des données.
+\end{itemize}
+
+\vspace{3pt}
+
+\projheader{Fadjma}{2025 -- Hackathon}{Traçabilité des dossiers de santé sur la blockchain Hedera}
+\noindent\textit{Technologies : Node.js \textbar{} React \textbar{} Hedera HCS \textbar{} Docker \textbar{} SQLite}
+\begin{itemize}
+  \item Application de traçabilité infalsifiable des événements médicaux ; plus de \textbf{500 transactions} enregistrées sur le réseau de test Hedera pendant la démonstration.
+  \item Travail en équipe sous contrainte de temps : conception, développement et présentation devant un jury.
+\end{itemize}
+
+% ============================================================
+%  APTITUDES
+% ============================================================
+\section*{Aptitudes pour la formation}
+
+\begin{itemize}
+  \item Pratique de la pédagogie active par projets et de l'apprentissage entre pairs (Zone 01).
+  \item Capacité à expliquer des notions techniques et à accompagner des apprenants dans la résolution de problèmes.
+  \item Rigueur, autonomie, travail en équipe, veille technologique continue.
+\end{itemize}
+
+% ============================================================
+%  LANGUES
+% ============================================================
+\section*{Langues}
+
+\noindent Français (courant) \textbar{} Wolof (langue maternelle) \textbar{} Anglais (professionnel)
+
+\end{document}
